@@ -1,0 +1,1112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Duyen Hairdressing Salon – Professional hairdressing services with personalised care, exceptional results, and affordable pricing. Rated 4.9 stars.">
+<meta name="keywords" content="hair salon, hairdresser, haircut, hair colouring, hair styling, blow dry, Duyen salon">
+<meta property="og:title" content="Duyen Hairdressing Salon – Beautiful Hair Starts Here">
+<meta property="og:description" content="Professional hairdressing services with personalised care, exceptional results, and affordable pricing. Rated 4.9 stars.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=1200">
+<title>Duyen Hairdressing Salon | Beautiful Hair Starts Here</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Duyen Hairdressing Salon",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "15"
+  },
+  "openingHours": ["Mo-Fr 09:00-18:00", "Sa 09:00-17:00"],
+  "priceRange": "$$"
+}
+</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --gold:#c9a96e;
+  --gold-light:#e8d5b0;
+  --gold-dark:#a07840;
+  --rose:#d4889a;
+  --rose-light:#f5e6ea;
+  --cream:#faf8f5;
+  --cream-dark:#f0ede8;
+  --charcoal:#2a2420;
+  --charcoal-soft:#4a3f38;
+  --mid:#7a6e68;
+  --light:#b5a89f;
+  --white:#ffffff;
+  --serif:'Cormorant Garamond',serif;
+  --sans:'DM Sans',sans-serif;
+  --shadow:0 4px 24px rgba(42,36,32,0.08);
+  --shadow-lg:0 12px 48px rgba(42,36,32,0.14);
+  --radius:12px;
+  --radius-lg:20px;
+  --transition:0.3s cubic-bezier(0.4,0,0.2,1);
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{font-family:var(--sans);color:var(--charcoal);background:var(--cream);overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{cursor:pointer;font-family:var(--sans);border:none;background:none}
+
+/* ── TYPOGRAPHY ── */
+.serif{font-family:var(--serif)}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.2}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar{width:5px}
+::-webkit-scrollbar-track{background:var(--cream)}
+::-webkit-scrollbar-thumb{background:var(--gold-light);border-radius:99px}
+
+/* ── UTILITY ── */
+.container{max-width:1100px;margin:0 auto;padding:0 24px}
+.section{padding:96px 0}
+.section-label{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-dark);font-weight:500;margin-bottom:12px}
+.section-title{font-size:clamp(2rem,5vw,3.2rem);color:var(--charcoal);margin-bottom:16px}
+.section-sub{font-size:1rem;color:var(--mid);line-height:1.75;max-width:520px}
+.text-center{text-align:center}
+.text-center .section-sub{margin:0 auto}
+
+/* ── REVEAL ANIMATION ── */
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease, transform 0.7s ease}
+.reveal.visible{opacity:1;transform:none}
+.reveal-delay-1{transition-delay:.1s}
+.reveal-delay-2{transition-delay:.2s}
+.reveal-delay-3{transition-delay:.3s}
+.reveal-delay-4{transition-delay:.4s}
+
+/* ══════════════════════════════════════════
+   NAV
+══════════════════════════════════════════ */
+#nav{position:fixed;top:0;left:0;right:0;z-index:1000;transition:background var(--transition),box-shadow var(--transition)}
+#nav.scrolled{background:rgba(250,248,245,0.96);backdrop-filter:blur(12px);box-shadow:0 2px 20px rgba(42,36,32,0.1)}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px;padding:0 24px;max-width:1100px;margin:0 auto}
+.nav-logo{font-family:var(--serif);font-size:1.5rem;color:var(--white);font-weight:400;transition:color var(--transition)}
+#nav.scrolled .nav-logo{color:var(--charcoal)}
+.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;align-items:center;gap:32px;list-style:none}
+.nav-links a{font-size:.85rem;letter-spacing:.06em;color:rgba(255,255,255,0.85);font-weight:400;transition:color var(--transition)}
+.nav-links a:hover{color:var(--gold-light)}
+#nav.scrolled .nav-links a{color:var(--charcoal-soft)}
+#nav.scrolled .nav-links a:hover{color:var(--gold-dark)}
+.nav-cta{background:var(--gold);color:var(--white)!important;padding:10px 22px;border-radius:99px;font-size:.82rem!important;letter-spacing:.08em;font-weight:500!important;transition:background var(--transition)!important}
+.nav-cta:hover{background:var(--gold-dark)!important}
+#nav.scrolled .nav-cta{background:var(--gold)!important}
+.hamburger{display:none;flex-direction:column;gap:5px;padding:8px;background:none;border:none}
+.hamburger span{display:block;width:24px;height:2px;background:var(--white);transition:var(--transition);border-radius:2px}
+#nav.scrolled .hamburger span{background:var(--charcoal)}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{display:none;position:fixed;inset:72px 0 0;background:var(--cream);z-index:999;flex-direction:column;padding:32px 24px;gap:8px}
+.mobile-menu.open{display:flex}
+.mobile-menu a{font-size:1.1rem;padding:14px 0;border-bottom:1px solid var(--cream-dark);color:var(--charcoal-soft);font-weight:400}
+.mobile-menu a:last-child{border:none}
+.mobile-menu .mob-cta{background:var(--gold);color:var(--white);text-align:center;border-radius:99px;padding:16px;margin-top:16px;font-weight:500}
+
+/* ══════════════════════════════════════════
+   HERO
+══════════════════════════════════════════ */
+#hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=1800&auto=format&fit=crop&q=80');background-size:cover;background-position:center top;filter:brightness(.55)}
+.hero-overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(42,36,32,0.65) 0%,rgba(42,36,32,0.3) 60%,rgba(201,169,110,0.15) 100%)}
+.hero-content{position:relative;z-index:1;padding:120px 24px 80px;max-width:680px;margin:0 auto;text-align:center}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,0.12);backdrop-filter:blur(8px);border:1px solid rgba(201,169,110,0.4);color:var(--gold-light);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;padding:8px 18px;border-radius:99px;margin-bottom:28px;animation:fadeDown .8s ease both}
+.hero-badge svg{width:14px;height:14px;fill:var(--gold-light)}
+.hero-stars{color:var(--gold-light);font-size:.95rem;letter-spacing:2px;animation:fadeDown .8s ease .1s both}
+.hero-h1{font-size:clamp(3rem,8vw,5.5rem);color:var(--white);font-weight:300;margin:16px 0 20px;line-height:1.05;letter-spacing:-.01em;animation:fadeDown .9s ease .15s both}
+.hero-h1 em{font-style:italic;color:var(--gold-light)}
+.hero-sub{font-size:1.05rem;color:rgba(255,255,255,0.8);line-height:1.75;margin-bottom:40px;font-weight:300;animation:fadeDown .9s ease .25s both}
+.hero-buttons{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;animation:fadeDown .9s ease .35s both}
+.btn-primary{background:var(--gold);color:var(--white);padding:15px 32px;border-radius:99px;font-size:.9rem;font-weight:500;letter-spacing:.04em;transition:var(--transition);box-shadow:0 4px 20px rgba(201,169,110,0.4)}
+.btn-primary:hover{background:var(--gold-dark);transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,169,110,0.5)}
+.btn-outline{background:transparent;color:var(--white);padding:15px 32px;border-radius:99px;font-size:.9rem;font-weight:400;letter-spacing:.04em;border:1.5px solid rgba(255,255,255,0.5);transition:var(--transition)}
+.btn-outline:hover{background:rgba(255,255,255,0.1);border-color:var(--white);transform:translateY(-2px)}
+.hero-scroll{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:8px;color:rgba(255,255,255,0.5);font-size:.7rem;letter-spacing:.12em;text-transform:uppercase;animation:fadeIn 1.5s ease 1s both}
+.hero-scroll-line{width:1px;height:40px;background:linear-gradient(to bottom,rgba(255,255,255,0.5),transparent);animation:scrollLine 1.5s ease-in-out infinite}
+
+/* ══════════════════════════════════════════
+   TRUST BAR
+══════════════════════════════════════════ */
+#trust{background:var(--charcoal);padding:0}
+.trust-inner{display:flex;flex-wrap:wrap;justify-content:center}
+.trust-item{flex:1;min-width:160px;max-width:220px;display:flex;flex-direction:column;align-items:center;text-align:center;padding:36px 20px;border-right:1px solid rgba(255,255,255,0.07)}
+.trust-item:last-child{border-right:none}
+.trust-icon{width:40px;height:40px;background:rgba(201,169,110,0.15);border-radius:50%;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.trust-icon svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:1.8}
+.trust-num{font-family:var(--serif);font-size:1.8rem;color:var(--white);font-weight:400;line-height:1}
+.trust-label{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--light);margin-top:4px;font-weight:400}
+
+/* ══════════════════════════════════════════
+   ABOUT
+══════════════════════════════════════════ */
+#about{background:var(--white)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.about-img-wrap{position:relative}
+.about-img{width:100%;height:520px;object-fit:cover;border-radius:var(--radius-lg)}
+.about-badge{position:absolute;bottom:-24px;right:-24px;background:var(--gold);color:var(--white);border-radius:var(--radius);padding:24px;text-align:center;box-shadow:var(--shadow-lg)}
+.about-badge-num{font-family:var(--serif);font-size:2.4rem;line-height:1;display:block}
+.about-badge-text{font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;opacity:.9}
+.about-list{list-style:none;margin:24px 0 36px;display:flex;flex-direction:column;gap:12px}
+.about-list li{display:flex;align-items:center;gap:12px;font-size:.95rem;color:var(--charcoal-soft)}
+.about-list svg{width:18px;height:18px;stroke:var(--gold);fill:none;stroke-width:2;flex-shrink:0}
+
+/* ══════════════════════════════════════════
+   SERVICES
+══════════════════════════════════════════ */
+#services{background:var(--cream)}
+.services-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px;margin-top:52px}
+.service-card{background:var(--white);border-radius:var(--radius-lg);padding:32px 28px;transition:var(--transition);border:1px solid transparent;position:relative;overflow:hidden}
+.service-card::before{content:'';position:absolute;inset:0;background:linear-gradient(135deg,var(--rose-light) 0%,transparent 60%);opacity:0;transition:var(--transition)}
+.service-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-lg);border-color:var(--gold-light)}
+.service-card:hover::before{opacity:1}
+.service-icon{width:52px;height:52px;background:var(--cream);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-bottom:20px;transition:var(--transition);position:relative}
+.service-icon svg{width:24px;height:24px;stroke:var(--gold-dark);fill:none;stroke-width:1.8}
+.service-card:hover .service-icon{background:var(--gold);box-shadow:0 4px 16px rgba(201,169,110,0.4)}
+.service-card:hover .service-icon svg{stroke:var(--white)}
+.service-title{font-family:var(--serif);font-size:1.2rem;color:var(--charcoal);margin-bottom:8px}
+.service-desc{font-size:.875rem;color:var(--mid);line-height:1.65;position:relative}
+
+/* ══════════════════════════════════════════
+   WHY CHOOSE US
+══════════════════════════════════════════ */
+#why{background:var(--charcoal);position:relative;overflow:hidden}
+#why::before{content:'';position:absolute;top:-120px;right:-120px;width:480px;height:480px;border-radius:50%;border:1px solid rgba(201,169,110,0.1)}
+#why::after{content:'';position:absolute;bottom:-80px;left:-80px;width:320px;height:320px;border-radius:50%;border:1px solid rgba(201,169,110,0.08)}
+#why .section-title{color:var(--white)}
+#why .section-sub{color:var(--light)}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px;margin-top:52px}
+.why-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:var(--radius-lg);padding:32px;transition:var(--transition)}
+.why-card:hover{background:rgba(201,169,110,0.08);border-color:rgba(201,169,110,0.3);transform:translateY(-4px)}
+.why-num{font-family:var(--serif);font-size:3rem;color:rgba(201,169,110,0.2);line-height:1;margin-bottom:16px;font-weight:300}
+.why-title{font-family:var(--serif);font-size:1.25rem;color:var(--white);margin-bottom:10px}
+.why-desc{font-size:.875rem;color:var(--light);line-height:1.65}
+
+/* ══════════════════════════════════════════
+   TESTIMONIALS
+══════════════════════════════════════════ */
+#testimonials{background:var(--rose-light)}
+.testimonial-wrap{position:relative;overflow:hidden;margin-top:52px}
+.testimonial-track{display:flex;transition:transform 0.5s cubic-bezier(0.4,0,0.2,1)}
+.testimonial-slide{min-width:100%;padding:4px}
+.testimonial-card{background:var(--white);border-radius:var(--radius-lg);padding:44px;box-shadow:var(--shadow);text-align:center;max-width:640px;margin:0 auto}
+.t-stars{color:var(--gold);font-size:1.1rem;letter-spacing:3px;margin-bottom:24px}
+.t-text{font-family:var(--serif);font-size:1.35rem;color:var(--charcoal);line-height:1.6;font-style:italic;font-weight:300;margin-bottom:28px}
+.t-author{font-size:.85rem;color:var(--mid);font-weight:500;letter-spacing:.06em}
+.t-dots{display:flex;justify-content:center;gap:10px;margin-top:28px}
+.t-dot{width:8px;height:8px;border-radius:50%;background:var(--light);border:none;padding:0;cursor:pointer;transition:var(--transition)}
+.t-dot.active{background:var(--gold);transform:scale(1.3)}
+.testimonial-rating{text-align:center;margin-top:52px}
+.rating-big{font-family:var(--serif);font-size:4rem;color:var(--charcoal);font-weight:300;line-height:1}
+.rating-stars{color:var(--gold);font-size:1.4rem;letter-spacing:4px;margin:8px 0}
+.rating-sub{font-size:.85rem;color:var(--mid)}
+
+/* ══════════════════════════════════════════
+   GALLERY
+══════════════════════════════════════════ */
+#gallery{background:var(--white)}
+.gallery-grid{columns:3;column-gap:14px;margin-top:52px}
+.gallery-item{break-inside:avoid;margin-bottom:14px;border-radius:var(--radius);overflow:hidden;cursor:pointer;position:relative}
+.gallery-item img{width:100%;display:block;transition:transform .5s ease}
+.gallery-item:hover img{transform:scale(1.04)}
+.gallery-item-overlay{position:absolute;inset:0;background:rgba(42,36,32,0);display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.gallery-item:hover .gallery-item-overlay{background:rgba(42,36,32,0.35)}
+.gallery-item-overlay svg{width:32px;height:32px;stroke:var(--white);fill:none;stroke-width:1.5;opacity:0;transition:var(--transition)}
+.gallery-item:hover .gallery-item-overlay svg{opacity:1}
+.lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.92);z-index:2000;align-items:center;justify-content:center}
+.lightbox.open{display:flex}
+.lightbox img{max-width:90vw;max-height:88vh;object-fit:contain;border-radius:var(--radius)}
+.lightbox-close{position:absolute;top:20px;right:24px;background:rgba(255,255,255,0.1);color:var(--white);border:none;border-radius:50%;width:44px;height:44px;font-size:1.3rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:var(--transition)}
+.lightbox-close:hover{background:rgba(255,255,255,0.2)}
+
+/* ══════════════════════════════════════════
+   BOOKING
+══════════════════════════════════════════ */
+#booking{background:var(--cream)}
+.booking-grid{display:grid;grid-template-columns:1fr 1.4fr;gap:72px;align-items:center;margin-top:52px}
+.booking-left .section-label{margin-bottom:12px}
+.booking-features{list-style:none;margin-top:28px;display:flex;flex-direction:column;gap:14px}
+.booking-features li{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--charcoal-soft)}
+.booking-features svg{width:16px;height:16px;stroke:var(--gold);fill:none;stroke-width:2.5;flex-shrink:0}
+.booking-form{background:var(--white);border-radius:var(--radius-lg);padding:44px;box-shadow:var(--shadow-lg)}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{display:flex;flex-direction:column;gap:6px;margin-bottom:16px}
+.form-group label{font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mid);font-weight:500}
+.form-group input,.form-group select,.form-group textarea{font-family:var(--sans);font-size:.9rem;color:var(--charcoal);background:var(--cream);border:1.5px solid var(--cream-dark);border-radius:var(--radius);padding:13px 16px;outline:none;transition:var(--transition);width:100%;-webkit-appearance:none}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--gold);background:var(--white);box-shadow:0 0 0 4px rgba(201,169,110,0.1)}
+.form-group textarea{resize:vertical;min-height:100px;line-height:1.6}
+.form-group input.error,.form-group select.error{border-color:#e24b4a}
+.form-error-msg{font-size:.78rem;color:#e24b4a;margin-top:4px;display:none}
+.form-group.has-error .form-error-msg{display:block}
+.form-submit{width:100%;background:var(--gold);color:var(--white);padding:16px;border-radius:99px;font-size:.9rem;font-weight:500;letter-spacing:.06em;transition:var(--transition);margin-top:8px}
+.form-submit:hover{background:var(--gold-dark);transform:translateY(-2px);box-shadow:0 8px 28px rgba(201,169,110,0.4)}
+.form-success{display:none;text-align:center;padding:32px}
+.form-success svg{width:56px;height:56px;stroke:var(--gold);fill:none;stroke-width:1.5;margin:0 auto 16px}
+.form-success h3{font-family:var(--serif);font-size:1.5rem;color:var(--charcoal);margin-bottom:8px}
+.form-success p{font-size:.9rem;color:var(--mid)}
+
+/* ══════════════════════════════════════════
+   CONTACT
+══════════════════════════════════════════ */
+#contact{background:var(--white)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:52px}
+.contact-info{display:flex;flex-direction:column;gap:28px}
+.contact-item{display:flex;gap:16px;align-items:flex-start}
+.contact-item-icon{width:44px;height:44px;background:var(--cream);border-radius:var(--radius);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.contact-item-icon svg{width:20px;height:20px;stroke:var(--gold-dark);fill:none;stroke-width:1.8}
+.contact-item-label{font-size:.75rem;letter-spacing:.1em;text-transform:uppercase;color:var(--light);margin-bottom:4px;font-weight:500}
+.contact-item-value{font-size:.95rem;color:var(--charcoal-soft);line-height:1.5}
+.contact-item-value a{color:var(--gold-dark);transition:var(--transition)}
+.contact-item-value a:hover{color:var(--gold)}
+.hours-table{width:100%;border-collapse:collapse;margin-top:8px}
+.hours-table td{padding:4px 0;font-size:.875rem;color:var(--charcoal-soft)}
+.hours-table td:last-child{text-align:right;color:var(--mid)}
+.map-placeholder{height:260px;background:linear-gradient(135deg,var(--cream) 0%,var(--cream-dark) 100%);border-radius:var(--radius-lg);display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;color:var(--mid);border:1.5px dashed var(--gold-light);margin-top:24px;font-size:.85rem}
+.map-placeholder svg{width:36px;height:36px;stroke:var(--gold-light);fill:none;stroke-width:1.5}
+
+/* ══════════════════════════════════════════
+   FAQ
+══════════════════════════════════════════ */
+#faq{background:var(--cream)}
+.faq-list{max-width:700px;margin:52px auto 0;display:flex;flex-direction:column;gap:12px}
+.faq-item{background:var(--white);border-radius:var(--radius-lg);border:1px solid var(--cream-dark);overflow:hidden;transition:var(--transition)}
+.faq-item.open{border-color:var(--gold-light);box-shadow:var(--shadow)}
+.faq-q{display:flex;align-items:center;justify-content:space-between;padding:22px 28px;cursor:pointer;gap:16px}
+.faq-q-text{font-family:var(--serif);font-size:1.1rem;color:var(--charcoal);font-weight:400}
+.faq-icon{width:28px;height:28px;border-radius:50%;background:var(--cream);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:var(--transition)}
+.faq-icon svg{width:14px;height:14px;stroke:var(--gold-dark);fill:none;stroke-width:2.5;transition:var(--transition)}
+.faq-item.open .faq-icon{background:var(--gold)}
+.faq-item.open .faq-icon svg{stroke:var(--white);transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease, padding .3s ease}
+.faq-a-inner{padding:0 28px 22px;font-size:.9rem;color:var(--mid);line-height:1.75}
+.faq-item.open .faq-a{max-height:200px}
+
+/* ══════════════════════════════════════════
+   FOOTER
+══════════════════════════════════════════ */
+footer{background:var(--charcoal);color:var(--white);padding:72px 0 0}
+.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:48px;margin-bottom:52px}
+.footer-logo{font-family:var(--serif);font-size:1.6rem;color:var(--white);margin-bottom:14px}
+.footer-logo span{color:var(--gold)}
+.footer-tagline{font-size:.85rem;color:var(--light);line-height:1.7;max-width:240px}
+.footer-heading{font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;font-weight:500}
+.footer-links{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-links a{font-size:.875rem;color:var(--light);transition:var(--transition)}
+.footer-links a:hover{color:var(--gold-light)}
+.footer-contact-item{display:flex;gap:10px;align-items:center;font-size:.875rem;color:var(--light);margin-bottom:10px}
+.footer-contact-item svg{width:15px;height:15px;stroke:var(--gold);fill:none;stroke-width:1.8;flex-shrink:0}
+.social-row{display:flex;gap:12px;margin-top:20px}
+.social-btn{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,0.07);display:flex;align-items:center;justify-content:center;transition:var(--transition);border:1px solid rgba(255,255,255,0.1)}
+.social-btn:hover{background:var(--gold);border-color:var(--gold)}
+.social-btn svg{width:16px;height:16px;fill:var(--light);transition:var(--transition)}
+.social-btn:hover svg{fill:var(--white)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.08);padding:24px 0;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.footer-copy{font-size:.8rem;color:rgba(255,255,255,0.4)}
+
+/* ══════════════════════════════════════════
+   FLOATING BUTTONS
+══════════════════════════════════════════ */
+.fab-group{position:fixed;bottom:28px;right:24px;display:flex;flex-direction:column;gap:12px;z-index:900;align-items:flex-end}
+.fab{display:flex;align-items:center;gap:10px;background:var(--gold);color:var(--white);padding:13px 20px;border-radius:99px;font-size:.82rem;font-weight:500;box-shadow:0 4px 24px rgba(201,169,110,0.45);transition:var(--transition);white-space:nowrap}
+.fab:hover{background:var(--gold-dark);transform:translateY(-2px);box-shadow:0 8px 32px rgba(201,169,110,0.5)}
+.fab.fab-call{background:var(--charcoal)}
+.fab.fab-call:hover{background:#3d342c}
+.fab svg{width:16px;height:16px;stroke:var(--white);fill:none;stroke-width:2}
+.back-top{position:fixed;bottom:28px;left:24px;width:44px;height:44px;border-radius:50%;background:var(--charcoal);color:var(--white);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:var(--transition);z-index:900;box-shadow:var(--shadow)}
+.back-top.visible{opacity:1;pointer-events:all}
+.back-top:hover{background:var(--gold)}
+.back-top svg{width:18px;height:18px;stroke:var(--white);fill:none;stroke-width:2}
+
+/* ══════════════════════════════════════════
+   KEYFRAMES
+══════════════════════════════════════════ */
+@keyframes fadeDown{from{opacity:0;transform:translateY(-20px)}to{opacity:1;transform:none}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes scrollLine{0%,100%{opacity:0.5;transform:scaleY(1)}50%{opacity:1;transform:scaleY(0.6)}}
+
+/* ══════════════════════════════════════════
+   RESPONSIVE
+══════════════════════════════════════════ */
+@media(max-width:900px){
+  .about-grid,.booking-grid,.contact-grid{grid-template-columns:1fr}
+  .about-img-wrap{max-width:480px;margin:0 auto}
+  .about-badge{right:0;bottom:-16px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .booking-left{display:none}
+}
+@media(max-width:700px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .section{padding:72px 0}
+  .gallery-grid{columns:2}
+  .form-row{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .fab-group{bottom:20px;right:16px;gap:10px}
+  .fab{padding:12px 16px;font-size:.78rem}
+  .trust-item{min-width:140px}
+  .hero-h1{font-size:clamp(2.4rem,10vw,4rem)}
+}
+@media(max-width:480px){
+  .gallery-grid{columns:2}
+  .hero-buttons{flex-direction:column;align-items:center}
+}
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══ -->
+<nav id="nav" role="navigation" aria-label="Main navigation">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo serif">Duyen <span>&</span> Co</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#booking" class="nav-cta">Book Now</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation menu">
+  <a href="#about" class="mob-link">About</a>
+  <a href="#services" class="mob-link">Services</a>
+  <a href="#testimonials" class="mob-link">Reviews</a>
+  <a href="#gallery" class="mob-link">Gallery</a>
+  <a href="#faq" class="mob-link">FAQ</a>
+  <a href="#contact" class="mob-link">Contact</a>
+  <a href="#booking" class="mob-cta">Book an Appointment →</a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero" aria-label="Hero">
+  <div class="hero-bg" role="img" aria-label="Salon interior"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 1l2.4 7.2H20l-6.2 4.5 2.4 7.3L10 15.5l-6.2 4.5 2.4-7.3L0 8.2h7.6z"/></svg>
+      Professional Hairdressing
+    </div>
+    <div class="hero-stars" aria-label="4.9 stars">★★★★★ 4.9</div>
+    <h1 class="hero-h1 serif">Beautiful Hair <em>Starts Here</em></h1>
+    <p class="hero-sub">Professional hairdressing services with personalised care, exceptional results, and affordable pricing you'll love.</p>
+    <div class="hero-buttons">
+      <a href="#booking" class="btn-primary">Book an Appointment</a>
+      <a href="tel:+610000000000" class="btn-outline">Call Us Now</a>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="hero-scroll-line"></div>
+    Scroll
+  </div>
+</section>
+
+<!-- ═══ TRUST BAR ═══ -->
+<section id="trust" aria-label="Trust indicators">
+  <div class="trust-inner">
+    <div class="trust-item reveal">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      </div>
+      <div class="trust-num">4.9</div>
+      <div class="trust-label">Star Rating</div>
+    </div>
+    <div class="trust-item reveal reveal-delay-1">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      </div>
+      <div class="trust-num">15+</div>
+      <div class="trust-label">Happy Reviews</div>
+    </div>
+    <div class="trust-item reveal reveal-delay-2">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      </div>
+      <div class="trust-num">100%</div>
+      <div class="trust-label">Professional</div>
+    </div>
+    <div class="trust-item reveal reveal-delay-3">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+      </div>
+      <div class="trust-num">$$</div>
+      <div class="trust-label">Affordable Pricing</div>
+    </div>
+    <div class="trust-item reveal reveal-delay-4">
+      <div class="trust-icon">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </div>
+      <div class="trust-num">2012</div>
+      <div class="trust-label">Est. Since</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section id="about" class="section">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <img src="https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?w=800&auto=format&fit=crop&q=80" alt="Duyen Hairdressing Salon interior" class="about-img" loading="lazy">
+        <div class="about-badge">
+          <span class="about-badge-num serif">10+</span>
+          <span class="about-badge-text">Years of Excellence</span>
+        </div>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title serif">Where Passion Meets Precision</h2>
+        <p style="color:var(--mid);line-height:1.8;font-size:.95rem;margin-bottom:20px">Since 2012, Duyen Hairdressing Salon has been the trusted destination for beautiful, expertly-crafted hair. We are passionate about delivering exceptional results with every visit — treating every client like family.</p>
+        <p style="color:var(--mid);line-height:1.8;font-size:.95rem">Our loyal customers return again and again because they know they'll receive personalised attention, honest advice, and a cut or colour that truly suits them. We believe everyone deserves to feel confident and beautiful — at a price that doesn't break the bank.</p>
+        <ul class="about-list">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Serving the community with pride since 2012
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Personalised consultations for every client
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Premium quality products, affordable pricing
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Warm, welcoming atmosphere for all ages
+          </li>
+        </ul>
+        <a href="#booking" class="btn-primary" style="display:inline-block">Book Your Visit</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="section-label">What We Offer</p>
+      <h2 class="section-title serif">Our Services</h2>
+      <p class="section-sub">From a classic cut to a complete colour transformation, we offer a full range of professional salon services.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+        </div>
+        <h3 class="service-title serif">Women's Haircuts</h3>
+        <p class="service-desc">Precision cuts tailored to your face shape, lifestyle, and personal style.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+        </div>
+        <h3 class="service-title serif">Men's Haircuts</h3>
+        <p class="service-desc">Sharp, clean cuts with expert attention to detail and styling.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V12"/><path d="M5.45 5.11L2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg>
+        </div>
+        <h3 class="service-title serif">Children's Haircuts</h3>
+        <p class="service-desc">Patient, gentle cuts for kids in a friendly, relaxed environment.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3 class="service-title serif">Hair Styling</h3>
+        <p class="service-desc">Creative styling for everyday elegance or standout special occasions.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+        </div>
+        <h3 class="service-title serif">Hair Colouring</h3>
+        <p class="service-desc">Balayage, highlights, full colour, and more — rich, lasting results.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-2">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+        </div>
+        <h3 class="service-title serif">Blow Dry Services</h3>
+        <p class="service-desc">Smooth, voluminous, or sleek — professional finish every time.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"/><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></svg>
+        </div>
+        <h3 class="service-title serif">Hair Treatments</h3>
+        <p class="service-desc">Nourishing treatments to restore moisture, shine, and strength.</p>
+      </div>
+      <div class="service-card reveal reveal-delay-1">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+        </div>
+        <h3 class="service-title serif">Special Occasion</h3>
+        <p class="service-desc">Wedding, formal, or event styling to ensure you look your absolute best.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY CHOOSE US ═══ -->
+<section id="why" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="section-label" style="color:var(--gold-light)">Why Duyen</p>
+      <h2 class="section-title serif" style="color:var(--white)">Why Our Clients Keep Coming Back</h2>
+      <p class="section-sub" style="color:var(--light)">Everything we do is centred around making you feel seen, valued, and genuinely delighted with your results.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-num serif">01</div>
+        <h3 class="why-title serif">Experienced Hairdresser</h3>
+        <p class="why-desc">Over a decade of professional experience across all hair types, textures, and styles.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-num serif">02</div>
+        <h3 class="why-title serif">Affordable Pricing</h3>
+        <p class="why-desc">Premium results shouldn't cost a fortune. Our pricing is honest and competitive.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-num serif">03</div>
+        <h3 class="why-title serif">Friendly Service</h3>
+        <p class="why-desc">Walk in as a stranger, leave as a regular. Our warm atmosphere keeps clients coming back.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-num serif">04</div>
+        <h3 class="why-title serif">Personalised Consultations</h3>
+        <p class="why-desc">Every appointment starts with listening to what you want and advising on what works best.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-1">
+        <div class="why-num serif">05</div>
+        <h3 class="why-title serif">Quality Products</h3>
+        <p class="why-desc">We use only trusted, high-performance haircare brands for every service.</p>
+      </div>
+      <div class="why-card reveal reveal-delay-2">
+        <div class="why-num serif">06</div>
+        <h3 class="why-title serif">Consistently Great Results</h3>
+        <p class="why-desc">Loyal customers since 2012 speak for themselves — we deliver, every single visit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="section-label">Client Love</p>
+      <h2 class="section-title serif">What Our Clients Say</h2>
+    </div>
+    <div class="testimonial-wrap reveal" id="testimonialWrap" aria-label="Client testimonials">
+      <div class="testimonial-track" id="tTrack">
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="t-stars" aria-label="5 stars">★★★★★</div>
+            <p class="t-text serif">"I've been coming here since 2012 and wouldn't trust anyone else with my hair. Duyen always knows exactly what I want — the results are consistently amazing."</p>
+            <div class="t-author">— Sarah M., loyal client since 2012</div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="t-stars" aria-label="5 stars">★★★★★</div>
+            <p class="t-text serif">"Absolutely fantastic service every single time. Great pricing, beautiful results, and such a welcoming atmosphere. Highly recommend to everyone!"</p>
+            <div class="t-author">— Jessica T., regular client</div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="t-stars" aria-label="5 stars">★★★★★</div>
+            <p class="t-text serif">"Professional, friendly, and always delivers exactly what I ask for. My hair has never looked better. Great value for money — you can't go wrong!"</p>
+            <div class="t-author">— Michelle L., new to salon</div>
+          </div>
+        </div>
+        <div class="testimonial-slide">
+          <div class="testimonial-card">
+            <div class="t-stars" aria-label="5 stars">★★★★★</div>
+            <p class="t-text serif">"Exceptional attention to detail and a genuinely caring approach. I bring my whole family here — cuts for the kids, colour for me. Everyone leaves happy!"</p>
+            <div class="t-author">— Rebecca K., family client</div>
+          </div>
+        </div>
+      </div>
+      <div class="t-dots" role="tablist" aria-label="Testimonial navigation" id="tDots"></div>
+    </div>
+    <div class="testimonial-rating reveal">
+      <div class="rating-big serif">4.9</div>
+      <div class="rating-stars" aria-label="4.9 out of 5 stars">★★★★★</div>
+      <div class="rating-sub">Based on 15 verified reviews</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ═══ -->
+<section id="gallery" class="section">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="section-label">Our Work</p>
+      <h2 class="section-title serif">From the Salon Chair</h2>
+      <p class="section-sub">A glimpse of the transformations, styles, and happy clients that make Duyen Hairdressing Salon special.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&auto=format&fit=crop&q=80">
+        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=600&auto=format&fit=crop&q=75" alt="Hair styling result" loading="lazy">
+        <div class="gallery-item-overlay"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-1" data-src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&auto=format&fit=crop&q=80">
+        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&auto=format&fit=crop&q=75" alt="Salon atmosphere" loading="lazy">
+        <div class="gallery-item-overlay"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-2" data-src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=800&auto=format&fit=crop&q=80">
+        <img src="https://images.unsplash.com/photo-1595476108010-b4d1f102b1b1?w=600&auto=format&fit=crop&q=75" alt="Hair colouring" loading="lazy">
+        <div class="gallery-item-overlay"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div>
+      </div>
+      <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=800&auto=format&fit=crop&q=80">
+        <img src="https://images.unsplash.com/photo-1492106087820-71f1a00d2b11?w=600&auto=format&fit=crop&q=75" alt="Women's haircut" loading="lazy">
+        <div class="gallery-item-overlay"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-1" data-src="https://images.unsplash.com/photo-1500840216050-6ffa99d75160?w=800&auto=format&fit=crop&q=80">
+        <img src="https://images.unsplash.com/photo-1500840216050-6ffa99d75160?w=600&auto=format&fit=crop&q=75" alt="Hair blow dry" loading="lazy">
+        <div class="gallery-item-overlay"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div>
+      </div>
+      <div class="gallery-item reveal reveal-delay-2" data-src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=800&auto=format&fit=crop&q=80">
+        <img src="https://images.unsplash.com/photo-1562322140-8baeececf3df?w=600&auto=format&fit=crop&q=75" alt="Professional styling" loading="lazy">
+        <div class="gallery-item-overlay"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer" aria-modal="true">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">✕</button>
+  <img id="lightboxImg" src="" alt="Gallery image">
+</div>
+
+<!-- ═══ BOOKING ═══ -->
+<section id="booking" class="section">
+  <div class="container">
+    <div class="booking-grid">
+      <div class="booking-left reveal">
+        <p class="section-label">Reserve Your Spot</p>
+        <h2 class="section-title serif">Book an Appointment</h2>
+        <p style="color:var(--mid);line-height:1.75;font-size:.95rem;margin-bottom:8px">Ready for your transformation? Fill in your details and we'll confirm your appointment promptly.</p>
+        <ul class="booking-features">
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Quick response — usually within a few hours
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            Flexible appointment times available
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            No hidden fees or surprise charges
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+            All ages and hair types welcome
+          </li>
+        </ul>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="booking-form">
+          <form id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fname">Full Name *</label>
+                <input type="text" id="fname" name="fname" placeholder="Your name" autocomplete="name">
+                <span class="form-error-msg">Please enter your name</span>
+              </div>
+              <div class="form-group">
+                <label for="fphone">Phone Number *</label>
+                <input type="tel" id="fphone" name="fphone" placeholder="04xx xxx xxx" autocomplete="tel">
+                <span class="form-error-msg">Please enter your phone number</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="femail">Email Address *</label>
+              <input type="email" id="femail" name="femail" placeholder="you@example.com" autocomplete="email">
+              <span class="form-error-msg">Please enter a valid email</span>
+            </div>
+            <div class="form-group">
+              <label for="fservice">Service Required *</label>
+              <select id="fservice" name="fservice">
+                <option value="">Select a service…</option>
+                <option>Women's Haircut</option>
+                <option>Men's Haircut</option>
+                <option>Children's Haircut</option>
+                <option>Hair Styling</option>
+                <option>Hair Colouring</option>
+                <option>Blow Dry</option>
+                <option>Hair Treatment</option>
+                <option>Special Occasion Styling</option>
+              </select>
+              <span class="form-error-msg">Please select a service</span>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fdate">Preferred Date *</label>
+                <input type="date" id="fdate" name="fdate">
+                <span class="form-error-msg">Please select a date</span>
+              </div>
+              <div class="form-group">
+                <label for="ftime">Preferred Time *</label>
+                <select id="ftime" name="ftime">
+                  <option value="">Select time…</option>
+                  <option>9:00 AM</option><option>9:30 AM</option>
+                  <option>10:00 AM</option><option>10:30 AM</option>
+                  <option>11:00 AM</option><option>11:30 AM</option>
+                  <option>12:00 PM</option><option>12:30 PM</option>
+                  <option>1:00 PM</option><option>1:30 PM</option>
+                  <option>2:00 PM</option><option>2:30 PM</option>
+                  <option>3:00 PM</option><option>3:30 PM</option>
+                  <option>4:00 PM</option><option>4:30 PM</option>
+                </select>
+                <span class="form-error-msg">Please select a time</span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="fmsg">Additional Notes</label>
+              <textarea id="fmsg" name="fmsg" placeholder="Any special requests or notes…"></textarea>
+            </div>
+            <button type="submit" class="form-submit">Request Appointment →</button>
+          </form>
+          <div class="form-success" id="formSuccess">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <h3 class="serif">Appointment Requested!</h3>
+            <p>Thank you! We'll confirm your booking within a few hours. Looking forward to seeing you soon.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact" class="section" style="background:var(--cream)">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="section-label">Get in Touch</p>
+      <h2 class="section-title serif">Visit or Contact Us</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Phone</div>
+            <div class="contact-item-value"><a href="tel:+610000000000">0400 000 000</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Email</div>
+            <div class="contact-item-value"><a href="mailto:hello@duyensalon.com.au">hello@duyensalon.com.au</a></div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Location</div>
+            <div class="contact-item-value">Your City, NSW Australia</div>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <div class="contact-item-label">Opening Hours</div>
+            <div class="contact-item-value">
+              <table class="hours-table">
+                <tr><td>Monday – Friday</td><td>9:00 AM – 6:00 PM</td></tr>
+                <tr><td>Saturday</td><td>9:00 AM – 5:00 PM</td></tr>
+                <tr><td>Sunday</td><td>Closed</td></tr>
+              </table>
+            </div>
+          </div>
+        </div>
+        <a href="tel:+610000000000" class="btn-primary" style="display:inline-flex;align-items:center;gap:10px;width:fit-content">
+          <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" fill="none" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          Call Now
+        </a>
+      </div>
+      <div class="reveal reveal-delay-2">
+        <div class="map-placeholder" role="img" aria-label="Map placeholder">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Map — Replace with Google Maps embed</span>
+          <span style="font-size:.75rem;color:var(--light)">Add your address to embed an interactive map</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section id="faq" class="section" style="background:var(--white)">
+  <div class="container">
+    <div class="text-center reveal">
+      <p class="section-label">Questions</p>
+      <h2 class="section-title serif">Frequently Asked Questions</h2>
+    </div>
+    <div class="faq-list" id="faqList">
+      <div class="faq-item reveal">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <span class="faq-q-text serif">Do I need an appointment?</span>
+          <div class="faq-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">We always recommend booking in advance to secure your preferred time, especially on weekends. Walk-ins are welcome where availability allows — give us a call to check.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <span class="faq-q-text serif">What services do you offer?</span>
+          <div class="faq-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">We offer a comprehensive range of services including women's, men's, and children's haircuts, hair colouring, balayage, highlights, blow dries, hair treatments, and special occasion styling.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-2">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <span class="faq-q-text serif">Do you cut children's hair?</span>
+          <div class="faq-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Absolutely! We love cutting children's hair and have plenty of experience making little ones feel comfortable and at ease. The whole family is welcome at Duyen Hairdressing Salon.</div></div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <span class="faq-q-text serif">How long does a colouring service take?</span>
+          <div class="faq-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">Depending on the service, hair colouring can take anywhere from 1.5 to 3 hours. Full colour, balayage, or highlights will take longer than a tint touch-up. We'll give you an accurate time estimate at your consultation.</div></div>
+      </div>
+      <div class="faq-item reveal reveal-delay-1">
+        <div class="faq-q" role="button" tabindex="0" aria-expanded="false">
+          <span class="faq-q-text serif">What payment methods do you accept?</span>
+          <div class="faq-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></div>
+        </div>
+        <div class="faq-a"><div class="faq-a-inner">We accept cash and all major card payments including Visa, Mastercard, and EFTPOS. Contactless payments are welcome too.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo serif">Duyen <span>&</span> Co</div>
+        <p class="footer-tagline">Professional hairdressing with heart, personalised care, and beautiful results — since 2012.</p>
+        <div class="social-row">
+          <a href="#" class="social-btn" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" class="social-btn" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="footer-heading">Quick Links</div>
+        <ul class="footer-links">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#booking">Book Appointment</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Services</div>
+        <ul class="footer-links">
+          <li><a href="#services">Women's Haircuts</a></li>
+          <li><a href="#services">Men's Haircuts</a></li>
+          <li><a href="#services">Children's Haircuts</a></li>
+          <li><a href="#services">Hair Colouring</a></li>
+          <li><a href="#services">Blow Dry</a></li>
+          <li><a href="#services">Special Occasions</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-heading">Contact</div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>0400 000 000</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>hello@duyensalon.com.au</span>
+        </div>
+        <div class="footer-contact-item">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          <span>Mon–Fri: 9AM–6PM<br>Sat: 9AM–5PM</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Duyen Hairdressing Salon. All rights reserved.</div>
+      <div class="footer-copy" style="color:rgba(255,255,255,0.25)">Rated 4.9 ★ · Est. 2012</div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ FLOATING BUTTONS ═══ -->
+<div class="fab-group" aria-label="Quick contact">
+  <a href="#booking" class="fab" aria-label="Book appointment">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+    Book Now
+  </a>
+  <a href="tel:+610000000000" class="fab fab-call" aria-label="Call now">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    Call Us
+  </a>
+</div>
+
+<!-- BACK TO TOP -->
+<button class="back-top" id="backTop" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+
+<script>
+// ── NAV SCROLL ──
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>{
+  nav.classList.toggle('scrolled',scrollY>60);
+  document.getElementById('backTop').classList.toggle('visible',scrollY>400);
+});
+
+// ── HAMBURGER ──
+const ham=document.getElementById('hamburger'),mob=document.getElementById('mobileMenu');
+ham.addEventListener('click',()=>{
+  const open=mob.classList.toggle('open');
+  ham.classList.toggle('open',open);
+  ham.setAttribute('aria-expanded',open);
+  document.body.style.overflow=open?'hidden':'';
+});
+mob.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
+  mob.classList.remove('open');ham.classList.remove('open');
+  ham.setAttribute('aria-expanded','false');document.body.style.overflow='';
+}));
+
+// ── SCROLL REVEAL ──
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
+  if(e.isIntersecting)e.target.classList.add('visible');
+}),{threshold:0.12,rootMargin:'0px 0px -40px 0px'});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// ── TESTIMONIAL SLIDER ──
+const track=document.getElementById('tTrack');
+const slides=track.querySelectorAll('.testimonial-slide');
+const dotsWrap=document.getElementById('tDots');
+let cur=0,timer;
+slides.forEach((_,i)=>{
+  const d=document.createElement('button');
+  d.className='t-dot'+(i===0?' active':'');
+  d.setAttribute('role','tab');d.setAttribute('aria-label','Testimonial '+(i+1));
+  d.addEventListener('click',()=>goTo(i));
+  dotsWrap.appendChild(d);
+});
+function goTo(n){
+  cur=n;
+  track.style.transform=`translateX(-${cur*100}%)`;
+  dotsWrap.querySelectorAll('.t-dot').forEach((d,i)=>d.classList.toggle('active',i===cur));
+}
+function next(){goTo((cur+1)%slides.length)}
+timer=setInterval(next,4500);
+track.addEventListener('mouseenter',()=>clearInterval(timer));
+track.addEventListener('mouseleave',()=>{timer=setInterval(next,4500)});
+// Touch support
+let ts=0;
+track.addEventListener('touchstart',e=>{ts=e.changedTouches[0].screenX},{passive:true});
+track.addEventListener('touchend',e=>{const dx=e.changedTouches[0].screenX-ts;if(Math.abs(dx)>40){dx<0?next():goTo((cur-1+slides.length)%slides.length)}});
+
+// ── LIGHTBOX ──
+const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lightboxImg');
+document.querySelectorAll('.gallery-item').forEach(item=>{
+  item.addEventListener('click',()=>{
+    lbImg.src=item.dataset.src;lbImg.alt=item.querySelector('img').alt;
+    lb.classList.add('open');document.body.style.overflow='hidden';
+  });
+  item.addEventListener('keydown',e=>{if(e.key==='Enter')item.click()});
+  item.setAttribute('tabindex','0');item.setAttribute('role','button');
+});
+document.getElementById('lightboxClose').addEventListener('click',()=>{
+  lb.classList.remove('open');document.body.style.overflow='';
+});
+lb.addEventListener('click',e=>{if(e.target===lb){lb.classList.remove('open');document.body.style.overflow=''}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')lb.classList.remove('open')});
+
+// ── FAQ ──
+document.querySelectorAll('.faq-q').forEach(q=>{
+  function toggle(){
+    const item=q.closest('.faq-item');
+    const open=!item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i=>i.classList.remove('open'));
+    if(open)item.classList.add('open');
+    q.setAttribute('aria-expanded',open);
+  }
+  q.addEventListener('click',toggle);
+  q.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();toggle()}});
+});
+
+// ── BOOKING FORM ──
+const form=document.getElementById('bookingForm');
+const success=document.getElementById('formSuccess');
+function validateField(el){
+  const group=el.closest('.form-group');
+  let ok=true;
+  if(el.type==='email'){ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(el.value)}
+  else{ok=el.value.trim()!==''}
+  el.classList.toggle('error',!ok);
+  group.classList.toggle('has-error',!ok);
+  return ok;
+}
+form.querySelectorAll('input,select,textarea').forEach(el=>{
+  el.addEventListener('blur',()=>el.value&&validateField(el));
+  el.addEventListener('input',()=>el.classList.contains('error')&&validateField(el));
+});
+form.addEventListener('submit',e=>{
+  e.preventDefault();
+  const fields=form.querySelectorAll('input[required],select[required]');
+  let allOk=true;
+  // Only required fields are marked via JS
+  const reqIds=['fname','fphone','femail','fservice','fdate','ftime'];
+  reqIds.forEach(id=>{const el=document.getElementById(id);if(!validateField(el))allOk=false});
+  if(allOk){form.style.display='none';success.style.display='block'}
+});
+
+// ── BACK TO TOP ──
+document.getElementById('backTop').addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+
+// ── SET MIN DATE FOR BOOKING ──
+const dateInput=document.getElementById('fdate');
+if(dateInput){const t=new Date();t.setDate(t.getDate()+1);dateInput.min=t.toISOString().split('T')[0]}
+</script>
+</body>
+</html>
